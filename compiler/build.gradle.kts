@@ -6,6 +6,7 @@ plugins {
 group = "io.github.jbock-java"
 
 tasks.withType<JavaCompile>().configureEach {
+  options.compilerArgs.add("-Xlint:deprecation")
   options.encoding = "UTF-8"
 }
 
